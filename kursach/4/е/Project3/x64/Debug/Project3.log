@@ -1,0 +1,5 @@
+﻿  Source2.c
+F:\Рабочий стол\курсовая курипта\Kursovaya\е\Source2.c(19,5): warning C4098: input_matrix: функция типа "void", возвращающая значение
+F:\Рабочий стол\курсовая курипта\Kursovaya\е\Source2.c(28,5): warning C4098: random_matrix: функция типа "void", возвращающая значение
+F:\Рабочий стол\курсовая курипта\Kursovaya\е\Source2.c(40,5): warning C4098: print_matrix: функция типа "void", возвращающая значение
+F:\Рабочий стол\курсовая курипта\Kursovaya\е\Source2.c(173,5): error C2059: синтаксическая ошибка: }
