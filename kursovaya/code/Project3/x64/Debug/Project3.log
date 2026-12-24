@@ -1,0 +1,3 @@
+﻿  Source2.c
+F:\Рабочий стол\курсовая курипта\Kursovaya\е\Source2.c(169,5): warning C4047: return: "int" отличается по уровням косвенного обращения от "int **"
+  Project3.vcxproj -> F:\Рабочий стол\курсовая курипта\Kursovaya\е\x64\Debug\Project3.exe
